@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>She Can Foundation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #fffafc;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff6fa5, #ff9dc2);
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 {
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffe8f1;
+        }
+
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 8%;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .hero-text h2 {
+            font-size: 52px;
+            color: #ff4f8b;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ff4f8b;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            box-shadow: 0 6px 15px rgba(255, 79, 139, 0.3);
+        }
+
+        .btn:hover {
+            background: #e63d79;
+            transform: translateY(-3px);
+        }
+
+        .hero-image {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .about {
+            padding: 80px 8%;
+            background: white;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 40px;
+            color: #ff4f8b;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 850px;
+            margin: auto;
+            font-size: 18px;
+            color: #555;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .card {
+            background: #fff0f5;
+            padding: 30px;
+            border-radius: 20px;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card h3 {
+            color: #ff4f8b;
+            margin-bottom: 10px;
+        }
+
+        .join {
+            padding: 90px 8%;
+            text-align: center;
+            background: linear-gradient(135deg, #ff6fa5, #ff9dc2);
+            color: white;
+        }
+
+        .join h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .join p {
+            max-width: 700px;
+            margin: auto;
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+
+        .join .btn {
+            background: white;
+            color: #ff4f8b;
+        }
+
+        .join .btn:hover {
+            background: #ffe8f1;
+        }
+
+        footer {
+            background: #222;
+            color: #ddd;
+            text-align: center;
+            padding: 25px;
+            font-size: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .hero-text h2 {
+                font-size: 38px;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>She Can Foundation</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#join">Join Us</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h2>Empowering Women To Build A Better Future</h2>
+            <p>
+                She Can Foundation is dedicated to supporting women through education,
+                opportunities, mentorship, and community development. Together, we can
+                create a world where every woman has the confidence to grow and succeed.
+            </p>
+            <a href="#join" class="btn">Become a Volunteer</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1200&auto=format&fit=crop"
+                alt="Women Empowerment" />
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            She Can Foundation is a non-profit organization focused on empowering
+            women and young girls by providing education support, skill development,
+            awareness programs, and community initiatives. Our mission is to inspire
+            confidence and create equal opportunities for everyone.
+        </p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Education</h3>
+                <p>Helping students and women access better learning opportunities.</p>
+            </div>
+
+            <div class="card">
+                <h3>Skill Development</h3>
+                <p>Providing training programs to improve career and life skills.</p>
+            </div>
+
+            <div class="card">
+                <h3>Community Support</h3>
+                <p>Creating awareness and building a strong support network.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="join" id="join">
+        <h2>Join Our Mission</h2>
+        <p>
+            Become a part of She Can Foundation and help us create a positive impact.
+            Your contribution and support can change lives and inspire communities.
+        </p>
+
+        <a href="#" class="btn">Join Now</a>
+    </section>
+
+    <footer>
+        <p>© 2026 She Can Foundation | Designed by Vikas Yadav</p>
+    </footer>
+
+</body>
+
+</html>
